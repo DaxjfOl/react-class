@@ -1,4 +1,5 @@
 import React from "react";
+import "./Demo.css";
 
 class ChildComponent extends React.Component {
     state = {
@@ -23,7 +24,7 @@ class ChildComponent extends React.Component {
         return (
             <>
                 {showJobs === false ?
-                    <div><button onClick={() => this.handleShowHide()}>Show</button></div>
+                    <div><button className="btn-show" onClick={() => this.handleShowHide()}>Show</button></div>
 
                     :
                     <>
